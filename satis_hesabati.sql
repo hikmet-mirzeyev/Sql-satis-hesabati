@@ -144,3 +144,28 @@ WHERE p.UnitPrice = (
 ORDER BY p.UnitPrice DESC;
 
 
+-- HİSSƏ 6
+
+-- TAPINTI 1: Bütün müştərilər təxminən eyni qədər pul xərcləyir
+--   Rəqəm:   Ən çox xərcləyən müştərilər (23 nəfər) gəlirin 28%-ni verir.
+--            Ən az xərcləyənlər (25 nəfər) isə 24%-ni verir. Fərq çox kiçikdir.
+--   İzah:    Şirkət bir-iki böyük müştəridən asılı deyil.
+--            Bir müştəri getsə, şirkət çox pul itirməz.
+--   Tövsiyə: Orta səviyyəli 45 müştəriyə endirim və bonus təklif edib
+--            onları daha çox alış etməyə həvəsləndirmək.
+
+-- TAPINTI 2: Pulun çoxunu bahalı məhsullar gətirir
+--   Rəqəm:   Bahalı məhsullar (30$ və yuxarı) bütün məhsulların üçdə biridir,
+--            amma gəlirin 64%-ni gətirir. Ucuz məhsullar isə cəmi 11% gətirir.
+--   İzah:    Bahalı məhsullar ucuzlar qədər çox satılır.
+--            Yəni müştərilər qiymətə görə almaqdan imtina etmir.
+--   Tövsiyə: Bahalı məhsulların anbarda həmişə olmasına diqqət etmək.
+--            Onlar bitsə, şirkət ən çox pulu itirər.
+
+-- TAPINTI 3: Ən çox alış edən müştərilər kiçik sifarişlər verir
+--   Rəqəm:   93 müştəridən 51-nin orta sifarişi şirkətin ortalamasından (27 539$) azdır.
+--            Ən çox sifariş verən SAVEA (190 sifariş) ən kiçik sifarişləri verir.
+--   İzah:    Bu müştərilər tez-tez gəlir, amma hər dəfə az alır.
+--            Hər dəfə bir az çox alsalar, şirkət əlavə ~8.7 milyon $ qazanar.
+--   Tövsiyə: Böyük sifarişlərə endirim, pulsuz çatdırılma və ya
+--            məhsul paketləri təklif etmək.
